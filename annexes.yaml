@@ -1,0 +1,18 @@
+# Ordem e título de cada anexo. Caminhos relativos a este arquivo.
+# heavy: true  -> o anexo entra só na versão completa (na leve vira página-aviso).
+# Arquivo ausente -> página-aviso "A INCLUIR" no lugar, para não travar a entrega.
+report: samples/relatorio.pdf
+annexes:
+  - letter: A
+    title: Registro fotográfico das atividades
+    files: [samples/anexos/foto_01.png, samples/anexos/foto_02.png, samples/anexos/foto_03.png]
+  - letter: B
+    title: Cartazes e programação dos seminários
+    files: [samples/anexos/cartaz.png, samples/anexos/programacao.pdf]
+  - letter: C
+    title: Certificados de participação
+    files: [samples/anexos/certificado.pdf, samples/anexos/certificado_seminario_2.pdf]
+  - letter: D
+    title: Catálogo da exposição
+    files: [samples/anexos/catalogo.pdf]
+    heavy: true
